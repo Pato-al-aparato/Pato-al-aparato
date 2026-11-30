@@ -10,9 +10,9 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <tr>
 <td width="72" align="center" valign="middle"><img src="assets/flight-simulator.svg" width="48" height="48" alt="Simulador espacial 2D"></td>
 <td valign="top">
-<h3><a href="https://github.com/Pato-al-aparato/flight-simulator-2d">Simulador espacial 2D</a></h3>
+<h3><a href="https://github.com/Pato-al-aparato/flight-simulator-2d">Simulador vuelo espacial 3D</a></h3>
 <sub>PROYECTO FINAL DAM · EN DESARROLLO</sub>
-<p>Proyecto de simulación espacial en 2D con Java y JavaFX, orientado a combinar un modelo físico simplificado, control manual y automático e instrumentación visual de vuelo.</p>
+<p>Proyecto de simulación espacial en 3D con Java y JavaFX, orientado a combinar un modelo físico simplificado, control manual y automático e instrumentación visual de vuelo.</p>
 <p><img src="assets/project-tags-tfg.svg" alt="Java · JavaFX · CSS · Simulación física"></p>
 <p>
 <a href="https://github.com/Pato-al-aparato/flight-simulator-2d"><img src="assets/action-repository-v1.svg" alt="Repositorio"></a>
