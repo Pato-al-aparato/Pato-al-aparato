@@ -8,7 +8,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 
 <table width="100%">
 <tr>
-<td><a href="https://github.com/Pato-al-aparato/flight-simulator-2d"><img src="assets/flight-horizon-v2.svg" width="100%" alt="Amanecer orbital sobre un planeta rocoso"></a></td>
+<td><a href="https://github.com/Pato-al-aparato/flight-simulator-2d"><img src="assets/flight-landscape-v3.svg" width="100%" alt="Paisaje orbital de un planeta y espacio profundo"></a></td>
 </tr>
 <tr>
 <td valign="top">
