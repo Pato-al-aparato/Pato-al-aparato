@@ -8,13 +8,13 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 
 <table width="100%">
 <tr>
-<td><a href="https://github.com/Pato-al-aparato/flight-simulator-2d"><img src="assets/flight-horizon.svg" width="100%" alt="Horizonte planetario iluminado en ámbar"></a></td>
+<td><a href="https://github.com/Pato-al-aparato/flight-simulator-2d"><img src="assets/flight-horizon-v2.svg" width="100%" alt="Amanecer orbital sobre un planeta rocoso"></a></td>
 </tr>
 <tr>
 <td valign="top">
 <h3><a href="https://github.com/Pato-al-aparato/flight-simulator-2d">Simulador de vuelo espacial | Física y control de navegación</a></h3>
 <p><sub>PROYECTO DE FIN DE CICLO · DAM · EN DESARROLLO</sub></p>
-<p>Desarrollo de un simulador de vuelo espacial en 3D con Java y JavaFX que combina un modelo físico simplificado, gestión de combustible y sistemas de control manual y automático. El proyecto busca recrear las distintas fases de una misión espacial, desde el despegue y la navegación hasta el aterrizaje, mediante una interfaz de instrumentación que permite supervisar y controlar la nave en tiempo real.</p>
+<p>Simulador de vuelo espacial en 3D que recrea las distintas fases de una misión, desde el despegue hasta el aterrizaje, combinando dinámica de vuelo, navegación y control manual y automático de la nave.</p>
 <p><img src="assets/project-tags-tfg.svg" alt="Java · JavaFX · CSS · Simulación física"></p>
 </td>
 </tr>
@@ -24,7 +24,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <tr>
 <td valign="top">
 <h3><a href="https://github.com/Pato-al-aparato/portfolio">Portfolio personal</a></h3>
-<sub>EN DESARROLLO · PROYECTO PERSONAL</sub>
+<p><sub>EN DESARROLLO · PROYECTO PERSONAL</sub></p>
 <p>Portfolio web diseñado desde cero para presentar mis proyectos y conocimientos mediante una identidad visual propia, una interfaz cuidada y especial atención al diseño UX/UI.</p>
 <p><img src="assets/project-tags-portfolio.svg" alt="HTML · CSS · JavaScript · UX/UI"></p>
 </td>
@@ -35,7 +35,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <tr>
 <td valign="top">
 <h3><a href="https://github.com/Pato-al-aparato/2dam-repo">2.º DAM — Repositorio académico</a></h3>
-<sub>ACTIVO · FORMACIÓN ACADÉMICA</sub>
+<p><sub>ACTIVO · FORMACIÓN ACADÉMICA</sub></p>
 <p>Repositorio académico de ejercicios, prácticas y proyectos de 2.º de DAM, organizado por módulos y temas como registro de aprendizaje y evolución técnica.</p>
 <p><img src="assets/project-tags-academico-v2.svg" alt="Java · Kotlin · Acceso a datos · Android"></p>
 </td>
