@@ -8,14 +8,11 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 
 <table width="100%">
 <tr>
-<td><a href="https://github.com/Pato-al-aparato/flight-simulator-2d"><img src="assets/flight-landscape-v3.svg" width="100%" alt="Paisaje orbital de un planeta y espacio profundo"></a></td>
-</tr>
-<tr>
 <td valign="top">
-<h3><a href="https://github.com/Pato-al-aparato/flight-simulator-2d">Simulador de vuelo espacial | Física y control de navegación</a></h3>
+<h3><a href="https://github.com/Pato-al-aparato/flight-simulator-3D">Simulador de vuelo espacial | Física y control de navegación</a></h3>
 <p><sub>PROYECTO DE FIN DE CICLO · DAM · EN DESARROLLO</sub></p>
 <p>Simulador de vuelo espacial en 3D que recrea las distintas fases de una misión, desde el despegue hasta el aterrizaje, combinando dinámica de vuelo, navegación y control manual y automático de la nave.</p>
-<p><img src="assets/project-tags-tfg.svg" alt="Java · JavaFX · CSS · Simulación física"></p>
+<p><img src="assets/project-tags-tfg.svg" height="36" alt="Java · JavaFX · JUnit · Git y GitHub"></p>
 </td>
 </tr>
 </table>
@@ -26,7 +23,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <h3><a href="https://github.com/Pato-al-aparato/portfolio">Portfolio personal</a></h3>
 <p><sub>EN DESARROLLO · PROYECTO PERSONAL</sub></p>
 <p>Portfolio web diseñado desde cero para presentar mis proyectos y conocimientos mediante una identidad visual propia, una interfaz cuidada y especial atención al diseño UX/UI.</p>
-<p><img src="assets/project-tags-portfolio.svg" alt="HTML · CSS · JavaScript · UX/UI"></p>
+<p><img src="assets/project-tags-portfolio.svg" height="36" alt="HTML · CSS · JavaScript · UX/UI"></p>
 </td>
 </tr>
 </table>
@@ -37,7 +34,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <h3><a href="https://github.com/Pato-al-aparato/2dam-repo">2.º DAM — Repositorio académico</a></h3>
 <p><sub>ACTIVO · FORMACIÓN ACADÉMICA</sub></p>
 <p>Repositorio académico de ejercicios, prácticas y proyectos de 2.º de DAM, organizado por módulos y temas como registro de aprendizaje y evolución técnica.</p>
-<p><img src="assets/project-tags-academico-v2.svg" alt="Java · Kotlin · Acceso a datos · Android"></p>
+<p><img src="assets/project-tags-academico-v2.svg" height="36" alt="Java · Kotlin · Acceso a datos · Android"></p>
 </td>
 </tr>
 </table>
@@ -58,4 +55,4 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 
 ## Actualmente
 
-Desarrollando mi **[proyecto final de DAM](https://github.com/Pato-al-aparato/flight-simulator-2d)**, un simulador espacial 3D con Java y JavaFX. Al mismo tiempo, estoy aprendiendo sobre **inteligencia artificial, agentes y automatización**, explorando su aplicación en la automatización de tareas y flujos de desarrollo.
+Desarrollando mi **[proyecto final de DAM](https://github.com/Pato-al-aparato/flight-simulator-3D)**, un simulador espacial 3D con Java y JavaFX. Al mismo tiempo, estoy aprendiendo sobre **inteligencia artificial, agentes y automatización**, explorando su aplicación en la automatización de tareas y flujos de desarrollo.
