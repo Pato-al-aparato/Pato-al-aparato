@@ -32,7 +32,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <tr>
 <td valign="top">
 <h3><a href="https://github.com/Pato-al-aparato/2dam-repo">2.º DAM — Repositorio académico</a></h3>
-<p><sub>FORMACIÓN ACADÉMICA · ACTIVO</sub></p>
+<p><sub>FORMACIÓN ACADÉMICA · EN DESARROLLO</sub></p>
 <p>Repositorio académico de ejercicios, prácticas y proyectos de 2.º de DAM, organizado por módulos y temas como registro de aprendizaje y evolución técnica.</p>
 <p><img src="assets/project-tags-academico-v2.svg" height="36" alt="Java · Kotlin · Acceso a datos · Android"></p>
 </td>
