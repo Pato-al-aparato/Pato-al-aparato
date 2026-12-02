@@ -21,7 +21,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <tr>
 <td valign="top">
 <h3><a href="https://github.com/Pato-al-aparato/portfolio">Portfolio personal</a></h3>
-<p><sub>EN DESARROLLO · PROYECTO PERSONAL</sub></p>
+<p><sub>PROYECTO PERSONAL · EN DESARROLLO</sub></p>
 <p>Portfolio web diseñado desde cero para presentar mis proyectos y conocimientos mediante una identidad visual propia, una interfaz cuidada y especial atención al diseño UX/UI.</p>
 <p><img src="assets/project-tags-portfolio.svg" height="36" alt="HTML · CSS · JavaScript · UX/UI"></p>
 </td>
@@ -32,7 +32,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <tr>
 <td valign="top">
 <h3><a href="https://github.com/Pato-al-aparato/2dam-repo">2.º DAM — Repositorio académico</a></h3>
-<p><sub>ACTIVO · FORMACIÓN ACADÉMICA</sub></p>
+<p><sub>FORMACIÓN ACADÉMICA · ACTIVO</sub></p>
 <p>Repositorio académico de ejercicios, prácticas y proyectos de 2.º de DAM, organizado por módulos y temas como registro de aprendizaje y evolución técnica.</p>
 <p><img src="assets/project-tags-academico-v2.svg" height="36" alt="Java · Kotlin · Acceso a datos · Android"></p>
 </td>
