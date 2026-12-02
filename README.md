@@ -11,7 +11,7 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 <td valign="top">
 <h3><a href="https://github.com/Pato-al-aparato/flight-simulator-3D">Simulador de vuelo espacial | Física y control de navegación</a></h3>
 <p><sub>PROYECTO DE FIN DE CICLO · DAM · EN DESARROLLO</sub></p>
-<p>Simulador de vuelo espacial en 3D que recrea las distintas fases de una misión, desde el despegue hasta el aterrizaje, combinando dinámica de vuelo, navegación y control manual y automático de la nave.</p>
+<p>Simulador de vuelo espacial que recrea las distintas fases de una misión, desde el despegue hasta el aterrizaje, combinando dinámica de vuelo, navegación y control manual y automático de la nave.</p>
 <p><img src="assets/project-tags-tfg.svg" height="36" alt="Java · JavaFX · JUnit · Git y GitHub"></p>
 </td>
 </tr>
@@ -55,4 +55,4 @@ Estudiante de **2.º de DAM** y técnico en **SMR**. Me interesa convertir ideas
 
 ## Actualmente
 
-Desarrollando mi **[proyecto final de DAM](https://github.com/Pato-al-aparato/flight-simulator-3D)**, un simulador espacial 3D con Java y JavaFX. Al mismo tiempo, estoy aprendiendo sobre **inteligencia artificial, agentes y automatización**, explorando su aplicación en la automatización de tareas y flujos de desarrollo.
+Desarrollando mi **[proyecto final de DAM](https://github.com/Pato-al-aparato/flight-simulator-3D)**, un simulador de vuelo espacial con Java y JavaFX. Al mismo tiempo, estoy aprendiendo sobre **inteligencia artificial, agentes y automatización**, explorando su aplicación en la automatización de tareas y flujos de desarrollo.
